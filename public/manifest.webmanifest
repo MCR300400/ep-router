@@ -1,5 +1,5 @@
 {
-  "name": "ep-router — Edge Traffic Game",
+  "name": "ep-router",
   "short_name": "ep-router",
   "description": "Puzzle game di routing del traffico di rete e mitigazione DDoS edge.",
   "start_url": "/",
